@@ -3,19 +3,6 @@ name: Backend CI
 on:
   pull_request:
     branches: [ develop, main ]
-    paths:
-      - 'api/**'
-      - 'core/**'
-      - 'infrastructure/**'
-      - 'batch/**'
-      - 'realtime/**'
-      - 'reindex-cli/**'
-      - 'build.gradle'
-      - 'settings.gradle'
-      - 'gradle/**'
-      - 'gradlew'
-      - 'gradle.properties'
-      - '.github/workflows/backend-ci.yml'
   push:
     branches: [ develop ]
     paths:
